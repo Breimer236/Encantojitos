@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rift D Maker | Impresión 3D personalizada y prototipos</title>
+  <meta name="description" content="Impresión 3D personalizada y prototipos para jóvenes creadores y emprendedores. Cuéntanos tu idea y la hacemos realidad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Rift D Maker, inicio">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <path d="M16 2 28 9v14L16 30 4 23V9z" fill="none" stroke="#00D1FF" stroke-width="2"/>
+          <path d="M9 13h14M9 17h14M9 21h14" stroke="#FF6B2C" stroke-width="2"/>
+        </svg>
+        <span>Rift D Maker</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#prototipos">Prototipos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto" class="btn btn-primary btn-small">Cotiza ya</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Tus ideas merecen existir en 3D.</h1>
+          <p class="lead">Impresión 3D personalizada y prototipos para jóvenes creadores. Cuéntanos tu idea y la convertimos en una pieza que puedes tener en las manos.</p>
+          <div class="actions">
+            <a href="#contacto" class="btn btn-primary">Cotiza tu proyecto</a>
+            <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+          </div>
+        </div>
+
+        <div class="printer" aria-hidden="true">
+          <div class="reveal"><div class="piece"></div></div>
+          <div class="nozzle"></div>
+          <div class="bed"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <h2>Lo que imprimimos para ti</h2>
+        <p class="section-intro">Desde un regalo único hasta la maqueta de tu proyecto. Tú pones la idea, nosotros la pieza.</p>
+        <div class="services">
+          <article class="service">
+            <h3>Piezas personalizadas</h3>
+            <p>Figuras, accesorios, llaveros, soportes y regalos que no encuentras en ninguna tienda.</p>
+          </article>
+          <article class="service">
+            <h3>Prototipos funcionales</h3>
+            <p>Prueba cómo se ve y cómo funciona tu producto antes de invertir en producirlo.</p>
+          </article>
+          <article class="service">
+            <h3>Proyectos académicos</h3>
+            <p>Maquetas y piezas para ingeniería, diseño y arquitectura, listas para tu entrega.</p>
+          </article>
+          <article class="service">
+            <h3>Diseño a medida</h3>
+            <p>¿No tienes el modelo 3D? Lo diseñamos contigo a partir de un boceto o una foto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prototipos">
+      <div class="container">
+        <div class="highlight">
+          <div>
+            <h2>¿Tienes una idea de negocio? Pruébala antes de producirla.</h2>
+            <p>Convertimos tu concepto en un prototipo real. Valida tu diseño, muéstralo a clientes o inversionistas y ajústalo sin gastar de más.</p>
+          </div>
+          <a href="#contacto" class="btn btn-primary" data-tipo="Prototipo">Quiero mi prototipo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="container">
+        <h2>Cómo funciona</h2>
+        <ol class="steps">
+          <li><h3>Cuéntanos tu idea</h3><p>Envía un boceto, una foto o tu archivo 3D.</p></li>
+          <li><h3>Recibe tu cotización</h3><p>Precio y tiempo claros, sin sorpresas.</p></li>
+          <li><h3>Imprimimos tu pieza</h3><p>Producción con revisión de calidad.</p></li>
+          <li><h3>Recíbela</h3><p>Entrega o recogida, lista para usar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="container about">
+        <div>
+          <h2>Somos Rift D Maker</h2>
+          <p>Una empresa de impresión 3D hecha para quienes tienen ideas y quieren verlas funcionar. Trabajamos con jóvenes creadores, estudiantes y emprendedores que necesitan piezas únicas o prototipos rápidos y a buen precio.</p>
+          <p>Creemos que fabricar no debería ser complicado ni caro. Por eso te acompañamos desde la primera idea hasta la pieza final.</p>
+        </div>
+        <ul class="facts">
+          <li><strong>Materiales</strong> PLA, PETG y resina</li>
+          <li><strong>Archivos</strong> STL, OBJ o solo un boceto</li>
+          <li><strong>Cantidad</strong> Desde una sola pieza</li>
+          <li><strong>Atención</strong> Directa por WhatsApp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container contact">
+        <div>
+          <h2>¿Listo para crear algo único?</h2>
+          <p>Escríbenos y recibe una cotización sin compromiso.</p>
+          <a href="#" class="btn btn-primary" data-whatsapp>Escríbenos por WhatsApp</a>
+        </div>
+
+        <form id="quoteForm" class="form" novalidate>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+
+          <label for="tipo">Tipo de proyecto</label>
+          <select id="tipo" name="tipo" required>
+            <option value="">Elige una opción</option>
+            <option>Pieza personalizada</option>
+            <option>Prototipo</option>
+            <option>Proyecto académico</option>
+            <option>Diseño a medida</option>
+          </select>
+
+          <label for="mensaje">Cuéntanos tu idea</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Enviar cotización por WhatsApp</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Rift D Maker</p>
+        <p>Impresión 3D personalizada y prototipos.</p>
+      </div>
+      <div>
+        <p>Correo: tu-correo@ejemplo.com</p>
+        <p>Ubicación: Tu ciudad, Colombia</p>
+        <p><a href="#" data-whatsapp>WhatsApp</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a></p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Rift D Maker. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
